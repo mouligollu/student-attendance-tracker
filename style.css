@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.form-container {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 200px;
+}
+
+input[type="date"] {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 70px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.export {
+  background: #007bff;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 90%;
+  background: white;
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  vertical-align: middle;
+}
+
+th {
+  background: #f2f2f2;
+}
+
+.status-present {
+  color: green;
+  font-weight: bold;
+}
+
+.status-absent {
+  color: red;
+  font-weight: bold;
+}
+
+td.editable {
+  cursor: pointer;
+  background: #f9f9f9;
+}
+
+td.editable:hover {
+  background: #e6f7ff;
+}
+
+input.editInput {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+  padding: 5px;
+}

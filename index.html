@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Attendance Tracker</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>📚 Student Attendance Tracker</h1>
+
+<div class="form-container">
+  <input type="text" id="studentName" placeholder="Enter student name" />
+  <button id="addStudentBtn">Add Student</button>
+</div>
+
+<div class="form-container">
+  <label for="attendanceDate">Select Date: </label>
+  <input type="date" id="attendanceDate" />
+  <button id="viewHistoryBtn">View Attendance</button>
+  <button id="exportBtn" class="export">Export to Excel</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Status</th>
+      <th>Mark Present</th>
+      <th>Mark Absent</th>
+      <th>Summary (P / A)</th>
+      <th>Edit Name</th>
+      <th>Delete</th>
+    </tr>
+  </thead>
+  <tbody id="studentList"></tbody>
+</table>
+
+<!-- Excel export library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
